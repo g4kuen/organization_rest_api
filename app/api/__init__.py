@@ -1,0 +1,5 @@
+from fastapi import APIRouter
+from .organizations import router as organizations_router
+
+api_router = APIRouter()
+api_router.include_router(organizations_router)
